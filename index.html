@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SPC Mobile Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="header">
+  <button id="menuBtn" class="menu-btn">☰</button>
+  <span class="title">SPC Dashboard</span>
+</header>
+
+<nav id="menu" class="menu">
+  <button data-target="default">Activity Loop</button>
+  <button data-target="storm">Storm Reports</button>
+  <button data-target="md">MD</button>
+  <button data-target="watches">Valid Watches</button>
+  <button data-target="fire1">Day 1 Fire</button>
+  <button data-target="fire2">Day 2 Fire</button>
+  <button data-target="d1">Day 1 Outlooks</button>
+  <button data-target="d2">Day 2 Outlooks</button>
+  <button data-target="d3">Day 3 Outlooks</button>
+  <button data-target="d48">Day 4-8 Outlooks</button>
+</nav>
+
+<main>
+
+<section id="default" class="section active">
+  <h2>Activity Loop</h2>
+  <div class="gif-card">
+    <h3>Activity Loop</h3>
+    <img data-src="https://www.spc.noaa.gov/products/activity_loop.gif" alt="Activity Loop" />
+  </div>
+</section>
+ 
+  <section id="storm" class="section">
+  <h2>Storm Reports</h2>
+  <div class="gif-card">
+    <h3>National All</h3>
+    <img data-src="https://www.spc.noaa.gov/climo/summary/2026/ruf/NAT/NAT_ALL.png" alt="National All" />
+  </div>
+  <div class="gif-card">
+    <h3>Today Unfiltered</h3>
+    <img data-src="https://www.spc.noaa.gov/climo/reports/today.gif" alt="Today Unfiltered" />
+  </div>
+  <div class="gif-card">
+    <h3>Today Filtered</h3>
+    <img data-src="https://www.spc.noaa.gov/climo/reports/today_filtered.gif" alt="Today Filtered" />
+  </div>
+  <div class="gif-card">
+    <h3>Yesterday Unfiltered</h3>
+    <img data-src="https://www.spc.noaa.gov/climo/reports/yesterday.gif" alt="Yesterday Unfiltered" />
+  </div>
+  <div class="gif-card">
+    <h3>Yesterday Filtered</h3>
+    <img data-src="https://www.spc.noaa.gov/climo/reports/yesterday_filtered.gif" alt="Yesterday Filtered" />
+  </div>
+</section>
+
+<section id="md" class="section">
+  <h2>Mesoscale Discussions</h2>
+  <div class="gif-card">
+    <h3>Active MDs</h3>
+    <img data-src="https://www.spc.noaa.gov/products/md/validmd.png" alt="Active MDs" />
+  </div>
+</section>
+
+<section id="watches" class="section">
+  <h2>Valid Watches</h2>
+  <div class="gif-card">
+    <h3>Valid Watches</h3>
+    <img data-src="https://www.spc.noaa.gov/products/watch/validww.png" alt="Valid Watches" />
+  </div>
+</section>
+
+<section id="fire1" class="section">
+  <h2>Day 1 Fire Outlook</h2>
+  <div class="gif-card">
+    <h3>Day 1 Fire</h3>
+    <img data-src="https://www.spc.noaa.gov/products/fire_wx/day1otlk_fire.gif" alt="Day 1 Fire" />
+  </div>
+</section>
+
+<section id="fire2" class="section">
+  <h2>Day 2 Fire Outlook</h2>
+  <div class="gif-card">
+    <h3>Day 2 Fire</h3>
+    <img data-src="https://www.spc.noaa.gov/products/fire_wx/day2otlk_fire.gif" alt="Day 2 Fire" />
+  </div>
+</section>
+
+<section id="d1" class="section">
+  <h2>Day 1 Outlooks</h2>
+  <div class="gif-card">
+    <h3>Day 1 Outlook - 1200</h3>
+    <img data-src="https://www.spc.noaa.gov/products/outlook/day1otlk_1200.gif" alt="Day 1 1200" />
+  </div>
+  <div class="gif-card">
+    <h3>Day 1 Outlook - 1300</h3>
+    <img data-src="https://www.spc.noaa.gov/products/outlook/day1otlk_1300.gif" alt="Day 1 1300" />
+  </div>
+  <div class="gif-card">
+    <h3>Day 1 Outlook - 1630</h3>
+    <img data-src="https://www.spc.noaa.gov/products/outlook/day1otlk_1630.gif" alt="Day 1 1630" />
+  </div>
+  <div class="gif-card">
+    <h3>Day 1 Outlook - 2000</h3>
+    <img data-src="https://www.spc.noaa.gov/products/outlook/day1otlk_2000.gif" alt="Day 1 2000" />
+  </div>
+</section>
+
+<section id="d2" class="section">
+  <h2>Day 2 Outlooks</h2>
+  <div class="gif-card">
+    <h3>Day 2 Outlook - 0700</h3>
+    <img data-src="https://www.spc.noaa.gov/products/outlook/day2otlk_0700.gif" alt="Day 2 0700" />
+  </div>
+  <div class="gif-card">
+    <h3>Day 2 Outlook - 1730</h3>
+    <img data-src="https://www.spc.noaa.gov/products/outlook/day2otlk_1730.gif" alt="Day 2 1730" />
+  </div>
+</section>
+
+<section id="d3" class="section">
+  <h2>Day 3 Outlooks</h2>
+  <div class="gif-card">
+    <h3>Day 3 Outlook - 0830</h3>
+    <img data-src="https://www.spc.noaa.gov/products/outlook/day3otlk_0830.gif" alt="Day 3 0830" />
+  </div>
+  <div class="gif-card">
+    <h3>Day 3 Outlook - 1930</h3>
+    <img data-src="https://www.spc.noaa.gov/products/outlook/day3otlk_1930.gif" alt="Day 3 1930" />
+  </div>
+</section>
+
+<section id="d48" class="section">
+  <h2>Day 4–8 Outlooks</h2>
+  <div class="gif-card">
+    <h3>Day 4–8 Outlooks</h3>
+    <img data-src="https://www.spc.noaa.gov/products/exper/day4-8/day48prob.gif" alt="Day 4-8 Outlooks" />
+  </div>
+</section>
+
+</main>
+
+</body>
+</html>
